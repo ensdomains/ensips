@@ -26,6 +26,8 @@ export const FrontMatterZod = z.object({
         status: z.enum(['draft', 'obsolete', 'final']),
         created: z.coerce.date(),
     }),
+    // Optional because ENSIPs merged before the field was introduced lack it
+    track: z.enum(['Core', 'Ecosystem']).optional(),
     ignoredRules: z.array(z.string()).optional(),
 });
 
