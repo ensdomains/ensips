@@ -11,6 +11,7 @@ This repository pertains to standards around the ENS protocol, for DAO governanc
 - Fork this repository and create a new branch
 - Create a new file in `/ensips/x.md` with your proposal for a new ENSIP, see [template.md](./template.md)
 - Submit a PR to this repository
+- Open a companion thread in the [Standards category](https://discuss.ens.domains/c/ens-dev/standards/43) of the ENS forum and link the thread and the PR to each other. The thread is the main place for the community to discuss the design.
 - An editor reviews the PR and assigns the ENSIP number by commenting `/assign-ensip`. The numbering bot replies with the reserved number and the renames to make. Numbers are assigned during review, not at merge, so a proposal can be discussed publicly under a stable name while it is still in review. An assigned number does not mean the proposal has been accepted.
 - Review process status will be updated via PR comments
 
