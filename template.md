@@ -9,6 +9,8 @@ ensip:
   created: '2024-01-01'
   # Status of the proposal, draft by default, updated by the editors
   status: draft
+# Track of the proposal, see the README
+track: Ecosystem
 ---
 
 # ENSIP-X: Title of the proposal

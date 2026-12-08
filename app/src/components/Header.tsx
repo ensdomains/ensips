@@ -13,6 +13,12 @@ export const Header: FC<{ frontmatter: Frontmatter }> = ({ frontmatter }) => {
                 <b>Status</b>
                 <div>{frontmatter.ensip.status}</div>
             </div>
+            {frontmatter.track && (
+                <div>
+                    <b>Track</b>
+                    <div>{frontmatter.track}</div>
+                </div>
+            )}
             <div>
                 <b>Created</b>
                 <div>
